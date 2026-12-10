@@ -1,20 +1,20 @@
 {
-  "name": "stabilityguard",
-  "package": "stabilityguard",
-  "version": "1.0.0",
-  "title": "مكتبة stabilityguard للغة APL",
-  "description": "مكتبة stabilityguard للغة APL. كلمات عربية للغة APL تلف حزمة stabilityguard.",
-  "entry": "stabilityguard_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stabilityguard"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stabilityguard"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stabilityguard"
+ "name": "stabilityguard",
+ "package": "stabilityguard",
+ "version": "1.0.0",
+ "title": "مكتبة stabilityguard للغة APL",
+ "description": "مراقبة استقرار تدريب PyTorch بأسماء عربية: الدقة والإنذارات.",
+ "entry": "stabilityguard_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stabilityguard"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stabilityguard"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stabilityguard"
 }
